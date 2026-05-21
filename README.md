@@ -1,13 +1,13 @@
-## Hi there, I'm Khethelo! 👋
+## Hi there, I'm ZeKhethelo! 👋
 
-I am an ambitious **BSc Cybersecurity Student** deeply passionate about network defense, cloud infrastructure, and building resilient digital solutions. I combine a strong academic foundation with practical hands-on experience to solve real-world security challenges. 
+I am an ambitious **Cybersecurity Student** deeply passionate about network defense, cloud infrastructure, and building resilient digital solutions. I combine a strong academic foundation with practical hands-on experience to solve real-world security challenges. 
 
 ---
 
 ### 💻 Professional Overview & Initiative
 * **🔭 Current Focus:** Completing an intensive 16-week virtual cybersecurity internship, gaining crucial exposure to industry-standard penetration testing tools and methodology and getting certified by CompTIA with A+ N+ Sec+
 * **🎓 Continuous Growth:** Constantly upskilling outside the classroom, currently doing deep-dive training in network engineering and cloud security fundamentals.
-* **🚀 Upcoming Milestone:** Starting an intensive 6-month cybersecurity bootcamp next month to sharpen my technical engineering capabilities.
+* **🚀 Ongoing Milestone:** Starting an intensive 6-month cybersecurity bootcamp to sharpen my technical engineering capabilities.
 
 ---
 
