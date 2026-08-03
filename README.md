@@ -1,4 +1,4 @@
-## Hi  I'm ZeKhethelo
+## Hi  I'm Zekhethelo
 
 I am an ambitious **Cybersecurity Student** deeply passionate about network defense, cloud infrastructure, and building resilient digital solutions. I combine a strong academic foundation with practical hands-on experience to solve real-world security challenges. 
 
