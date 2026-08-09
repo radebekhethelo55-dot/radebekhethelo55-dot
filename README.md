@@ -1,11 +1,11 @@
 ## Hi  I'm Zekhethelo
 
-I am an ambitious **Cybersecurity Student** deeply passionate about network defense, cloud infrastructure, and building resilient digital solutions. I combine a strong academic foundation with practical hands-on experience to solve real-world security challenges. 
+I am a  **Cybersecurity Student** deeply passionate about Cloud Security, cloud infrastructure, and building resilient digital solutions. I combine a strong academic foundation with practical hands-on experience to solve real-world security challenges. 
 
 ---
 
 ###  Professional Overview & Initiative
-* **Current Focus:**  gaining crucial exposure to industry-standard penetration testing tools and methodology and getting certified by CompTIA with A+ N+ Sec+
+* **Current Focus:**  gaining crucial exposure to industry-standard Networking and methodology and getting certified by CompTIA with A+ N+ Sec+
 * **Continuous Growth:** Constantly upskilling outside the classroom, currently doing deep-dive training in network engineering and cloud security fundamentals.
 
 
